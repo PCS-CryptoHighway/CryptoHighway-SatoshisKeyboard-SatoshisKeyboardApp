@@ -39,7 +39,7 @@ export const BAR_INFO = {
     how: [
       'Spent on Craft batteries, scroll and cosmetic packs, and minting items as NFTs.',
       'Spent H2O isn’t burned: it returns to the treasury and is sold again or paid out as Play rewards. Network fees and NFT mint costs go to the company.',
-      'Earned from Play module leaderboards, purchases, the starter pack and the launch Rewards Hub campaign.',
+      'Earned from Play module leaderboards, purchases, the starter pack and the launch rewards in the Rewards Hub.',
     ],
     connects: {
       product: 'On-chain SPL token with mint and freeze authority removed. The treasury program can be updated now and is locked once revenue arrives.',
